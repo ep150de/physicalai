@@ -16,6 +16,43 @@
 - Add the `noise` preprocessor, which draws fresh flow-matching start noise on
   every call for exports that take the noise as a graph input.
 
+## [0.5.0](https://github.com/openvinotoolkit/physicalai/compare/v0.4.0...v0.5.0) (2026-11-17)
+
+
+### ✨ Features
+
+* **inference:** add a noise preprocessor for flow-matching exports ([#455](https://github.com/openvinotoolkit/physicalai/issues/455)) ([8381d43](https://github.com/openvinotoolkit/physicalai/commit/8381d439c2660d357b4b9d633f28ea7e7ed42c81))
+* **inference:** add VLA-JEPA preprocessor ([#441](https://github.com/openvinotoolkit/physicalai/issues/441)) ([b6b846a](https://github.com/openvinotoolkit/physicalai/commit/b6b846ae9ea37d77b55dc032eba16a3a2427cc37))
+
+
+### 🐛 Bug Fixes
+
+* **rebot-b601:** time the RS gripper's stall checks instead of counting commands ([#454](https://github.com/openvinotoolkit/physicalai/issues/454)) ([dceb16b](https://github.com/openvinotoolkit/physicalai/commit/dceb16bbcc88ad5b494b0727e69e3b4ec1fd5bf8))
+* **runtime:** report every RTC worker error as WorkerDiedError ([#448](https://github.com/openvinotoolkit/physicalai/issues/448)) ([6461af1](https://github.com/openvinotoolkit/physicalai/commit/6461af18b131541459351fd9433e3883838e2d41))
+* **transport:** disable TCP listeners on non-owner robot sessions ([#456](https://github.com/openvinotoolkit/physicalai/issues/456)) ([b4461cc](https://github.com/openvinotoolkit/physicalai/commit/b4461cc03adacad5a9d37bb1b2cbae31f4e7e0b3))
+
+
+### ♻️ Code Refactoring
+
+* **runtime:** remove unused Zenoh observer scaffolding ([#463](https://github.com/openvinotoolkit/physicalai/issues/463)) ([37a940c](https://github.com/openvinotoolkit/physicalai/commit/37a940c3b0c43ca9746f260e6e47a83651558db5))
+
+
+### 👷 CI/CD
+
+* Automerge configuration for renovate bot PRs ([#452](https://github.com/openvinotoolkit/physicalai/issues/452)) ([ed33556](https://github.com/openvinotoolkit/physicalai/commit/ed33556c73c02a7ec8fddfa2eea4778a68223ee8))
+
+
+### 🔧 Chores
+
+* **deps:** bump transformers to 5.22.0 ([#444](https://github.com/openvinotoolkit/physicalai/issues/444)) ([ad2b0be](https://github.com/openvinotoolkit/physicalai/commit/ad2b0be09010d0295a7e91e183f6e73dbb823fbf))
+* **deps:** lock file maintenance ([#449](https://github.com/openvinotoolkit/physicalai/issues/449)) ([fba2633](https://github.com/openvinotoolkit/physicalai/commit/fba2633a8a8b64ac28805f01ec2e6f66ee6fbfb0))
+* **deps:** lock file maintenance ([#457](https://github.com/openvinotoolkit/physicalai/issues/457)) ([0ec06e9](https://github.com/openvinotoolkit/physicalai/commit/0ec06e9f38ac69170f391cf8343d83f7c6081668))
+* **deps:** lock file maintenance ([#460](https://github.com/openvinotoolkit/physicalai/issues/460)) ([e3dd944](https://github.com/openvinotoolkit/physicalai/commit/e3dd9445a188f99c30afd92077b22a927c16b2bb))
+* **deps:** update github actions ([#459](https://github.com/openvinotoolkit/physicalai/issues/459)) ([c4c9454](https://github.com/openvinotoolkit/physicalai/commit/c4c94545c98e66c955eec013395732206987289a))
+* **main:** release physicalai-lerobot-plugin 0.4.1 ([#386](https://github.com/openvinotoolkit/physicalai/issues/386)) ([c354d75](https://github.com/openvinotoolkit/physicalai/commit/c354d751b17951b1c7f4922b67f5abb8c388cedf))
+* **main:** release physicalai-trossen-plugin 0.3.0 ([#383](https://github.com/openvinotoolkit/physicalai/issues/383)) ([605304d](https://github.com/openvinotoolkit/physicalai/commit/605304d1859c598ab397fd6cc7560a0105da7a1e))
+* more explicit pathlib enforcement ([#466](https://github.com/openvinotoolkit/physicalai/issues/466)) ([f492294](https://github.com/openvinotoolkit/physicalai/commit/f49229439d2c20f6ba07c58d3c15ec44f9ff13af))
+
 ## [0.4.0](https://github.com/openvinotoolkit/physicalai/compare/v0.3.0...v0.4.0) (2026-11-06)
 
 
