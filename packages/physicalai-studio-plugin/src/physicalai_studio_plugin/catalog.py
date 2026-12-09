@@ -80,7 +80,7 @@ class RobotCatalogDefinition(Generic[_PayloadT]):
 
     type: str
     display_name: str
-    role: Literal["follower", "leader"]
+    role: Literal["follower", "leader", "autonomous"]
     robot_builder: BuildRobotCallable | None = None
     robot_payload: _PayloadModelT | None = None
     asset: RobotAsset | None = None
